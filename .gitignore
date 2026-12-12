@@ -1,0 +1,10 @@
+backend/*.o
+backend/*.exe
+*.db
+work/tmp/
+work/hello.*
+work/npm-cache/
+work/npm-cli/
+work/pnpm-home/
+work/ui-taste-support/
+work/npm.tgz

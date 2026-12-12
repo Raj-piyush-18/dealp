@@ -1,0 +1,61 @@
+{
+  "comparison": "existing-system",
+  "schemaVersion": "uizze.visual-evidence.v1",
+  "checks": [
+    {
+      "state": "Dashboard initial view",
+      "observed": "No screenshot captured. Browser URL policy rejected the local file: URL; C++ HTTP server did not expose localhost:8080 in this environment.",
+      "id": "desktop-render",
+      "status": "blocked"
+    },
+    {
+      "state": "Dashboard responsive layout",
+      "observed": "No mobile screenshot captured because the browser could not open the local page; no responsive visual comparison is claimed.",
+      "id": "mobile-render",
+      "status": "blocked"
+    }
+  ],
+  "requiredChecks": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "id": "desktop-render",
+      "kind": "visual"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "id": "mobile-render",
+      "kind": "visual"
+    }
+  ],
+  "unresolved": [
+    "Browser refused the file: URL under its security policy.",
+    "The local backend port did not accept HTTP requests during this session.",
+    "Visual comparison, keyboard interaction, and complete browser flow remain unverified."
+  ],
+  "scope": "DealFlow dashboard refinement",
+  "sources": [
+    {
+      "path": "../frontend/index.html",
+      "sha256": "c0c3e8aa88222b50e868e75bd6be50d9b8345c099957f4206c82ab14d2385e67"
+    },
+    {
+      "path": "../frontend/script.js",
+      "sha256": "d987a93a212b1dbbf36f46bc00326dde6ce5da74b44ab2a7da19c30a5b47e18a"
+    },
+    {
+      "path": "../frontend/style.css",
+      "sha256": "d28276b41ac8257521920b3749308b1895f38bbd98c3fee2d5e22396689275e1"
+    },
+    {
+      "path": "../frontend/dashboard.html",
+      "sha256": "c0c3e8aa88222b50e868e75bd6be50d9b8345c099957f4206c82ab14d2385e67"
+    }
+  ],
+  "platform": "web"
+}
